@@ -20,7 +20,7 @@ Generated datasets, detections, videos, virtual environments, and downloaded mod
 
 ## Trained segmentation model
 
-`models/land_segmentation.pt` is the DeepLabV3-ResNet50 land-segmentation model trained in [Google Colab](https://colab.research.google.com/drive/1LWBMd82nbUmHZDcvURVzxKjOMJ-zYkf9?authuser=2#scrollTo=DmWo6a1h67BP). It was trained for 15 epochs on Kaggle's `faizalkarim/flood-area-segmentation` dataset, using binary masks where land is class `1` and flood water is class `0`.
+`models/land_segmentation.pt` is the DeepLabV3-ResNet50 land-segmentation model trained in [Google Colab](https://colab.research.google.com/drive/1LWBMd82nbUmHZDcvURVzxKjOMJ-zYkf9?usp=sharing). It was trained for 15 epochs on Kaggle's `faizalkarim/flood-area-segmentation` dataset, using binary masks where land is class `1` and flood water is class `0`.
 
 The model is stored with Git LFS because its size exceeds GitHub's standard per-file limit. Clone the repository normally with Git LFS installed to retrieve it:
 
