@@ -24,6 +24,10 @@ data/flood_segmentation/
 *.h5
 *.keras
 
+# The trained segmentation model is versioned separately with Git LFS.
+!models/
+!models/land_segmentation.pt
+
 # Jupyter and editor metadata
 .ipynb_checkpoints/
 .vscode/
